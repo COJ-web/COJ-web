@@ -1,16 +1,27 @@
-## Hi there 👋
+# 你好，我是曹建 👋
 
-<!--
-**COJ-web/COJ-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+目前就读于西安电子科技大学，正在学习《开源软件开发实践》课程。
 
-Here are some ideas to get you started:
+平时主要使用 GitHub 查找学习资料和参考一些开源项目，
+最近也开始尝试把自己的学习成果和小工具放到这里进行管理。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 最近在学习
+
+- Git 的基本操作、分支管理与版本控制
+- GitHub 和 Gitee 上的项目管理与协作
+- 常见开源许可证的区别及使用场景
+- Linux 操作系统与 openKylin 开源社区
+
+## 本学期想完成的事情
+
+- [x] 创建个人主页和第一个公开仓库
+- [ ] 独立完成一个实用的小工具，并编写使用文档
+- [ ] 熟悉 Git 从本地提交到远程推送的完整流程
+- [ ] 参与一次 openKylin 社区贡献
+
+## 关于这个主页
+
+这里会陆续整理我的课程实践、个人项目以及学习过程中遇到的问题。
+
+希望以后再回头看这些仓库时，不仅能看到当时写了什么，
+也能知道为什么这样做，以及哪些地方还可以改进。

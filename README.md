@@ -1,27 +1,16 @@
 # 你好，我是曹建 👋
 
-目前就读于西安电子科技大学，正在学习《开源软件开发实践》课程。
+我在西安电子科技大学读书，最近在学 Git、Linux 和开源项目协作。整理课程笔记时，移动一次文件夹就可能弄丢好几张图片的链接，于是我做了一个小工具 [md-path-check](https://github.com/COJ-web/md-path-check)，用来找出需要修改的行。
 
-平时主要使用 GitHub 查找学习资料和参考一些开源项目，
-最近也开始尝试把自己的学习成果和小工具放到这里进行管理。
+## 《开源软件开发实践》学习记录
 
-## 最近在学习
+- [x] **建立个人主页，了解开源社区** · [三款工具的许可调查与 Vue PR 阅读笔记](https://github.com/COJ-web/COJ-web/blob/main/open-source-notes.md)
+- [x] **完成一个可运行的小工具** · [使用说明与测试](https://github.com/COJ-web/md-path-check) · [为什么选 MIT](https://github.com/COJ-web/md-path-check/blob/main/compliance-analysis.md)
+- [x] **从本地提交到远程推送** · [Gitee 首次推送记录](https://gitee.com/Aurora_520/my-first-repo) · `master` 分支的首次提交为 `8b59003`
+- [x] **向 openKylin 提交安装反馈** · [官方 PR !427](https://gitee.com/openkylin/community-management/pulls/427) · [安装记录全文](https://gitee.com/Aurora_520/community-management/blob/Feat_desktop_feedback/社区贡献实践/西安电子科技大学/Aurora_520.md)
 
-- Git 的基本操作、分支管理与版本控制
-- GitHub 和 Gitee 上的项目管理与协作
-- 常见开源许可证的区别及使用场景
-- Linux 操作系统与 openKylin 开源社区
+## 接下来想做的事
 
-## 本学期想完成的事情
+安装 openKylin 时，进度条在 31% 停了很久，后来报错的地方却是系统分区空间不足。下次复测我想固定处理器和内存，只调整虚拟硬盘容量，看看安装器分给系统的空间会怎样变化。
 
-- [x] 创建个人主页和第一个公开仓库
-- [ ] 独立完成一个实用的小工具，并编写使用文档
-- [ ] 熟悉 Git 从本地提交到远程推送的完整流程
-- [ ] 参与一次 openKylin 社区贡献
-
-## 关于这个主页
-
-这里会陆续整理我的课程实践、个人项目以及学习过程中遇到的问题。
-
-希望以后再回头看这些仓库时，不仅能看到当时写了什么，
-也能知道为什么这样做，以及哪些地方还可以改进。
+[Gitee 主页 · Aurora_520](https://gitee.com/Aurora_520)
